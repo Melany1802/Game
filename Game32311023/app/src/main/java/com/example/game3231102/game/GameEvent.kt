@@ -1,0 +1,3 @@
+package com.example.game3231102.game
+
+enum class GameEvent { SHOOT, ENEMY_HIT, EXPLOSION, POWER_UP, PLAYER_HIT, LEVEL_UP, BOSS_APPEAR, GAME_OVER, VICTORY }
